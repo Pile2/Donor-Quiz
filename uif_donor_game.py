@@ -1,4 +1,4 @@
-# UIF Donor Classification — Streamlit Game
+# GivingLens — Donor Capacity Trainer (Streamlit Game)
 # Run locally with:  streamlit run uif_donor_game.py
 
 import streamlit as st
@@ -7,7 +7,11 @@ import math
 from dataclasses import dataclass
 from typing import Dict, List, Tuple
 
-st.set_page_config(page_title='UIF Donor Classification Game', page_icon='🏦', layout='centered')
+st.set_page_config(
+    page_title='GivingLens — Donor Capacity Trainer',
+    page_icon='🔎',
+    layout='centered'
+)
 
 # --------------------------
 # Data structures & helpers
@@ -152,8 +156,8 @@ if 'streak' not in st.session_state:
 # --------------------------
 # UI
 # --------------------------
-st.title('🏦 UIF Donor Classification — Game')
-st.caption('Practice reading model outputs and classifying wealth capacity tiers. Click “New Donor” for a randomized profile.')
+st.title('🔎 GivingLens — Donor Capacity Trainer')
+st.caption('Practice interpreting donor profiles and model probabilities using the GivingLens training tool. Click “New Donor” for a randomized profile.')
 
 with st.sidebar:
     st.header('Game Controls')
@@ -242,4 +246,4 @@ else:
     st.write('• Mid-career stage — balanced accumulation profile.')
 
 st.markdown('---')
-st.caption('Training prototype for UIF toolkit: four probabilities per donor (<25k, 25k–100k, 100k–500k, 500k+). Use judgment for near-boundary cases.')
+st.caption('GivingLens prototype for UIF toolkit: four probabilities per donor (<25k, 25k–100k, 100k–500k, 500k+). Use judgment for near-boundary cases.')
